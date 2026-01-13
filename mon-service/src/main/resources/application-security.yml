@@ -1,0 +1,6 @@
+spring:
+  security:
+    jwt:
+      application-id: 4113df8d-402a-4267-80d4-7cfccf4e17dd
+      issuer: http://localhost
+      secret: a9ab269711237c1c3e319dababfecbf8b5ee28355dcfb44c8eb0ae049d169e64

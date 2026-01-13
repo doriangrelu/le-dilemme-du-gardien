@@ -1,0 +1,15 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: passport-demo
+
+resources:
+  - ingress.yml
+  - statefullset.yml
+  - service.yml
+
+configMapGenerator:
+  - name: keycloak-passport-realm
+    files:
+      - configuration/passport-demo-realm.json
+      - configuration/passport-demo-users-0.json

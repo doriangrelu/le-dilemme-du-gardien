@@ -1,0 +1,12 @@
+spring:
+  cloud:
+    gateway:
+      server:
+        webmvc:
+          routes:
+            - id: mon-service
+              uri: http://localhost:8183
+              predicates:
+                - Path=/mon-service/{segment}
+              filters:
+                - SetPath=/api/{segment}

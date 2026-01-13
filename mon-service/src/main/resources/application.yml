@@ -1,0 +1,16 @@
+spring:
+  profiles:
+    include: security
+  application:
+    name: mon-service
+server:
+  servlet:
+    context-path: /api
+  port: '8183'
+
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
+        web: DEBUG
